@@ -29,6 +29,9 @@ SRC = os.path.join(ROOT, "src")
 DIST = os.path.join(ROOT, "dist")
 SITE_URL = "https://www.fbcbarbourville.com"
 PREVIEW = "--preview" in sys.argv
+# Set by the deploy workflow from GitHub Pages: "/fbcbarbourville-site" while the
+# site lives at <user>.github.io/fbcbarbourville-site, empty once the custom domain is on.
+BASE = os.environ.get("BASE_PATH", "").rstrip("/")
 
 # Old Squarespace addresses that should keep working after the move.
 REDIRECTS = {
@@ -48,7 +51,7 @@ def href(path):
     if not path.startswith("/") or path.startswith("//"):
         return path
     if not PREVIEW:
-        return path
+        return BASE + path
     page, _, frag = path[1:].partition("#")
     if "." in page.rsplit("/", 1)[-1]:  # a file such as /assets/css/site.css
         return path[1:]
@@ -129,7 +132,7 @@ def build():
     # Tell GitHub Pages not to run Jekyll over the output.
     open(os.path.join(DIST, ".nojekyll"), "w").close()
     print(f"Built {len(sitemap)} pages and {len(REDIRECTS)} redirects into dist/"
-          + (" (preview links)" if PREVIEW else ""))
+          + (" (preview links)" if PREVIEW else f" (base path '{BASE}')" if BASE else ""))
 
 
 if __name__ == "__main__":

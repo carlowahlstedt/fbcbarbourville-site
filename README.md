@@ -37,6 +37,8 @@ python3 -m http.server -d dist 8000
 ```
 
 `python3 build.py` (no flag) is the production build, with clean URLs like `/about-us`.
+The deploy workflow passes `BASE_PATH` from GitHub Pages, so links work both at
+`carlowahlstedt.github.io/fbcbarbourville-site/` and, once it's set, at the custom domain (where the base path is empty).
 
 ## Old Squarespace addresses
 
