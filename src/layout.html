@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{canonical}}">
+  <meta property="og:site_name" content="First Baptist Church Barbourville">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{canonical}}">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.fbcbarbourville.com/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="/"><img src="/assets/img/logo.png" alt="First Baptist Church Barbourville" width="300" height="74"></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span><span class="visually-hidden">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/im-new" data-nav="im-new">I'm New</a></li>
+          <li class="has-sub">
+            <button class="sub-toggle" aria-expanded="false">Who We Are</button>
+            <ul class="sub">
+              <li><a href="/about-us" data-nav="about-us">About Us</a></li>
+              <li><a href="/meet-the-staff" data-nav="meet-the-staff">Meet the Staff</a></li>
+              <li><a href="/our-history" data-nav="our-history">Our History</a></li>
+            </ul>
+          </li>
+          <li><a href="/next-steps" data-nav="next-steps">Next Steps</a></li>
+          <li><a href="/ministries" data-nav="ministries">Ministries</a></li>
+          <li><a href="/watch" data-nav="watch">Watch &amp; Listen</a></li>
+          <li><a href="/calendar" data-nav="calendar">Calendar</a></li>
+        </ul>
+        <a class="social-icon" href="https://www.facebook.com/firstbcbarbourville" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21h2.9z"/></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+{{content}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-name">First Baptist Church Barbourville</p>
+        <address>
+          201 N. Main Street<br>
+          Barbourville, KY 40906<br>
+          <a href="tel:+16065463636">(606) 546-3636</a><br>
+          <a href="mailto:thefirstbcfamily@gmail.com">thefirstbcfamily@gmail.com</a>
+        </address>
+      </div>
+      <div>
+        <p class="footer-name">Quick Links</p>
+        <ul class="footer-links">
+          <li><a href="https://fbcbarbourville.churchcenter.com/giving">Give</a></li>
+          <li><a href="https://fbcbarbourville.churchcenter.com/people/forms/704479">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <a class="social-icon" href="https://www.facebook.com/firstbcbarbourville" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21h2.9z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
